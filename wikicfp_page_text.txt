@@ -1,0 +1,292 @@
+Event	When	Where	Deadline	
+ICSOFT 2026	21st International Conference on Software Technologies	
+Jul 16, 2026 - Jul 18, 2026	Porto, Portugal	Mar 3, 2026
+SENSORNETS 2026	13th International Conference on Sensors, IoT and Intelligent Networks	
+Jul 18, 2026 - Jul 20, 2026	Porto, Portugal	Mar 3, 2026
+DATA 2026	15th International Conference on Data Science, Technology and Applications	
+Jul 16, 2026 - Jul 18, 2026	Porto, Portugal	Mar 3, 2026
+ICSBT 2026	23rd International Conference on Smart Business Technologies	
+Jul 19, 2026 - Jul 20, 2026	Porto, Portugal	Mar 3, 2026
+SIMULTECH 2026	16th International Conference on Simulation and Modeling Methodologies, Technologies and Applications	
+Jul 18, 2026 - Jul 20, 2026	Porto, Portugal	Mar 3, 2026
+CGI 2026	Computer Graphics International	
+Jul 6, 2026 - Jul 10, 2026	London, UK	Mar 2, 2026
+VARIABILITY 2026	International Conference on Software and Systems Reuse, Product Lines, and Configuration	
+Sep 29, 2026 - Oct 2, 2026	Limassol, Cyprus	Apr 2, 2026
+ICDCS 2026	46th IEEE International Conference on Distributed Computing Systems	
+Jun 22, 2026 - Jun 25, 2026	Seoul, South Korea	Dec 12, 2025 (Dec 5, 2025)
+ICDCS 2026	46th IEEE International Conference on Distributed Computing Systems	
+Jun 22, 2026 - Jun 25, 2026	Seoul, South Korea	Dec 12, 2025 (Dec 5, 2025)
+HCCE 2025	2025 7th International Conference on Hydraulic, Civil and Construction Engineering	
+Dec 19, 2025 - Dec 21, 2025	Guangzhou, China	Nov 19, 2025
+HAXD 2026	The 2nd International Conference on Human-AI Interaction and Experience Design	
+Jun 9, 2026 - Jun 12, 2026	Valencia, Spain	Feb 20, 2026
+CHIIR 2026	ACM SIGIR Conference on Human Information Interaction and Retrieval	
+Mar 22, 2026 - Mar 26, 2026	Seattle, WA, USA	Oct 15, 2025 (Oct 8, 2025)
+CEPGT 2025	2025 10th International Conference on Clean Energy and Power Generation Technology	
+Dec 19, 2025 - Dec 21, 2025	Changzhou, China	Nov 28, 2025
+IMPACT.AI 2026	Intelligent Management, Pedagogy, and Collaborative Transformation through AI Conference	
+Jan 3, 2026 - Jan 4, 2026	Rome (online)	Nov 27, 2025
+AIMED 2025	AI for Management, Education and Development Conference	
+Dec 14, 2025 - Dec 15, 2025	Budapest (online)	Nov 20, 2025
+COORDINATION 2026	28th International Conference on Coordination Models and Languages	
+Jun 9, 2026 - Jun 11, 2026	Urbino, Italy	Feb 6, 2026 (Jan 30, 2026)
+BDEIM 2025	2025 6th International Conference on Big Data Economy and Information Management	
+Dec 19, 2025 - Dec 21, 2025	Chengdu, China	Nov 19, 2025
+WHISPER 2026	Workshop on Hidden Information, Steganography, Privacy, and Emerging Risks	
+Feb 9, 2026 - Feb 13, 2026	Cagliari	Dec 5, 2025
+ICHBC 2025	2025 5th International Conference on High Performance Computing, Big Data and Communication Engineering	
+Dec 19, 2025 - Dec 21, 2025	Guangzhou, China	Nov 19, 2025
+EduTeach 2026	10th Canadian International Conference on Education, Teaching & Technology 2026	
+Jun 6, 2026 - Jun 7, 2026	Toronto, Canada	Apr 15, 2026 (May 15, 2026)
+
+Artificial Intelligence
+(ordered by deadline)
+ 
+Event	When	Where	Deadline	
+IEEE-ICAIRC 2025	2025 5th International Conference on Artificial Intelligence, Robotics, and Communication	
+Nov 7, 2025 - Nov 9, 2025	Xiamen,China	Nov 7, 2025
+NMDME 2025	2025 5th International Conference on New Media Development and Modernized Education	
+Nov 7, 2025 - Nov 9, 2025	Xi'an, China	Nov 7, 2025
+IEEE-ICAICE 2025	2025 6th International Conference on Artificial Intelligence and Computer Engineering	
+Nov 7, 2025 - Nov 9, 2025	Chongqing, China	Nov 7, 2025
+EI/Scopus-ICDSIC 2025	2025 International Conference on Digital Society and Intelligent Computing-EI/Scopus	
+Nov 7, 2025 - Nov 9, 2025	Guangzhou, China	Nov 7, 2025
+IJSPTM 2025	International Journal of Security, Privacy and Trust Management	
+N/A	N/A	Nov 8, 2025
+EEIEJ 2025	Emerging Trends in Electrical, Electronics & Instrumentation Engineering: An international Journal	
+N/A	N/A	Nov 8, 2025
+DPPR 2025	15th International Conference on Digital Image Processing and Pattern Recognition	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+CCSEAI 2025	2nd International Conference on Computer Science, Engineering and AI	
+Dec 18, 2025 - Dec 19, 2025	Virtual Conference	Nov 8, 2025
+SPPR 2025	14th International Conference on Signal, Image Processing and Pattern Recognition	
+Nov 22, 2025 - Nov 23, 2025	London, United Kingdom	Nov 8, 2025
+IJSCAI 2025	International Journal on Soft Computing, Artificial Intelligence and Applications	
+N/A	N/A	Nov 8, 2025
+MLDS 2025	6th International Conference on Machine Learning Techniques and Data Science	
+Nov 22, 2025 - Nov 23, 2025	London, United Kingdom	Nov 8, 2025
+CNDC 2025	12th International Conference on Computer Networks & Data Communications	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+ELELIJ 2025	Electrical and Electronics Engineering: An International Journal	
+N/A	N/A	Nov 8, 2025
+IBCOM 2025	6th International Conference on IoT, Blockchain & Cloud Computing	
+Nov 22, 2025 - Nov 23, 2025	London, United Kingdom	Nov 8, 2025
+CORAJ 2025	3rd International Conference on Operations Research and Applications	
+Dec 27, 2025 - Dec 28, 2025	Dubai, UAE	Nov 8, 2025
+SOEA 2026	10th International Conference on Software Engineering and Applications	
+Jan 24, 2026 - Jan 25, 2026	Copenhagen, Denmark	Nov 8, 2025
+MLCL 2026	7th International Conference on Machine learning and Cloud Computing	
+Jan 17, 2026 - Jan 18, 2026	Zurich, Switzerland	Nov 8, 2025
+IJHAS 2025	International Journal of Humanities, Art and Social Studies	
+N/A	N/A	Nov 8, 2025
+ACINT 2025	3rd International Conference on Advanced Computational Intelligence	
+Dec 27, 2025 - Dec 28, 2025	Dubai, UAE	Nov 8, 2025
+DSA 2025	6th International Conference on Data Science and Applications	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+Event	When	Where	Deadline	
+EI/Scopus-ICDSIC 2025	2025 International Conference on Digital Society and Intelligent Computing-EI/Scopus	
+Nov 7, 2025 - Nov 9, 2025	Guangzhou, China	Nov 7, 2025
+IEEE-PoSEI 2025	2025 5th International Conference on Power System and Energy Internet-IEEE Xplore/EI/Scopus	
+Nov 7, 2025 - Nov 9, 2025	Changde, China	Nov 7, 2025
+IBCOM 2025	6th International Conference on IoT, Blockchain & Cloud Computing	
+Nov 22, 2025 - Nov 23, 2025	London, United Kingdom	Nov 8, 2025
+IJSEA 2025	International Journal of Software Engineering & Applications - ERA Indexed, H Index 36	
+N/A	N/A	Nov 8, 2025
+DSA 2025	6th International Conference on Data Science and Applications	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+NLPTA 2025	6th International Conference on NLP Techniques and Applications	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+IJBBR 2025	International Journal of BRIC Business Research	
+N/A	N/A	Nov 8, 2025
+CCSEAI 2025	2nd International Conference on Computer Science, Engineering and AI	
+Dec 18, 2025 - Dec 19, 2025	Virtual Conference	Nov 8, 2025
+IJDKP 2025	International Journal of Data Mining & Knowledge Management Process	
+N/A	N/A	Nov 8, 2025
+ORAJ 2025	Operations Research and Applications: An International Journal	
+N/A	N/A	Nov 8, 2025
+P2PTM 2025	15th International Conference on Peer-to-Peer Networks and Trust Management	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+HAS 2025	2nd International Conference on Humanities, Art and Social Studies	
+Nov 29, 2025 - Nov 30, 2025	Virtual Conference	Nov 8, 2025
+CSITAI 2025	3rd International Conference on Computer Science, Information Technology & AI	
+Dec 27, 2025 - Dec 28, 2025	Dubai, UAE	Nov 8, 2025
+SPPR 2025	14th International Conference on Signal, Image Processing and Pattern Recognition	
+Nov 22, 2025 - Nov 23, 2025	London, United Kingdom	Nov 8, 2025
+ACIJ 2025	Advanced Computing: An International Journal	
+N/A	N/A	Nov 8, 2025
+DPPR 2025	15th International Conference on Digital Image Processing and Pattern Recognition	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+IJCNC 2025	International Journal of Computer Networks & Communications - Scopus, ERA, H Index - 41	
+N/A	N/A	Nov 8, 2025
+ANaNO 2025	2nd International Conference on Advanced Nanoscience and Technology	
+Nov 29, 2025 - Nov 30, 2025	Virtual Conference	Nov 8, 2025
+SOEA 2026	10th International Conference on Software Engineering and Applications	
+Jan 24, 2026 - Jan 25, 2026	Copenhagen, Denmark	Nov 8, 2025
+SCAI 2025	14th International Conference on Soft Computing, Artificial Intelligence and Applications	
+Nov 22, 2025 - Nov 23, 2025	London, United Kingdom	Nov 8, 2025
+first | previous | Page 1 | next | last	Total of 8775 CFPs in 439 pages	
+Event	When	Where	Deadline	
+ISPR 2026	12th International Conference on Image and Signal Processing	
+Jan 17, 2026 - Jan 18, 2026	Zurich, Switzerland	Nov 8, 2025
+SIPO 2026	10th International Conference on Signal, Image Processing	
+Jan 24, 2026 - Jan 25, 2026	Copenhagen, Denmark	Nov 8, 2025
+MLCL 2026	7th International Conference on Machine learning and Cloud Computing	
+Jan 17, 2026 - Jan 18, 2026	Zurich, Switzerland	Nov 8, 2025
+VLSI 2025	16th International Conference on VLSI	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+DPPR 2025	15th International Conference on Digital Image Processing and Pattern Recognition	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+SOEA 2026	10th International Conference on Software Engineering and Applications	
+Jan 24, 2026 - Jan 25, 2026	Copenhagen, Denmark	Nov 8, 2025
+MATHCS 2025	3rd International Conference on Mathematics, Computer Science & Engineering	
+Dec 27, 2025 - Dec 28, 2025	Dubai, UAE	Nov 8, 2025
+SIPIJ 2025	Signal & Image Processing : An International Journal - WJCI Listed, H index - 35	
+N/A	N/A	Nov 9, 2025
+BIOEJ 2025	Bioscience & Engineering: An International Journal	
+N/A	N/A	Nov 10, 2025
+Ei/Scopus-SGGEA 2025	2025 2nd Asia Conference on Smart Grid, Green Energy and Applications (SGGEA 2025)	
+Dec 12, 2025 - Dec 14, 2025	Shanghai, China	Nov 10, 2025
+SPIE CVCI 2026	SPIE--2026 7th International Conference on Computer Vision and Computational Intelligence (CVCI 2026)	
+Jan 9, 2026 - Jan 11, 2026	Sapporo, Japan	Nov 10, 2025
+IEEE-EICARS 2025	2025 International Conference on Electronic Information, Computer and Aerospace Remote Sensing-IEEE Xplore/EI/Scopus	
+Dec 12, 2025 - Dec 14, 2025	Jiangmen, China	Nov 10, 2025
+IJCSITCE 2025	The International Journal of Computational Science, Information Technology and Control Engineering	
+N/A	N/A	Nov 10, 2025
+MSIEID 2025	2025 7th Management Science Informatization and Economic Innovation Development Conference	
+Nov 28, 2025 - Nov 30, 2025	Bengbu, China	Nov 10, 2025
+ICIGP--EI 2026	2026 The 9th International Conference on Image and Graphics Processing (ICIGP 2026)	
+Jan 16, 2026 - Jan 18, 2026	Wuhan, China	Nov 10, 2025
+ICCCV 2026	2026 The 8th International Conference on Control and Computer Vision (ICCCV 2026)	
+Apr 3, 2026 - Apr 5, 2026	Tsukuba, Japan	Nov 10, 2025
+ACPR 2025	The 8th Asian Conference on Pattern Recognition	
+Nov 10, 2025 - Nov 13, 2025	Gold Coast, Australia	Nov 10, 2025 (Nov 3, 2025)
+IEEE-AEEGE 2025	2025 4th International Conference on Advanced Electronics, Electrical and Green Energy (AEEGE 2025)	
+Dec 12, 2025 - Dec 14, 2025	Chengdu, China	Nov 12, 2025
+VISAPP 2026	21st International Conference on Computer Vision Theory and Applications	
+Mar 9, 2026 - Mar 11, 2026	Marbella, Spain	Nov 13, 2025
+BIOIMAGING 2026	13th International Conference on Bioimaging	
+Mar 2, 2026 - Mar 4, 2026	Marbella, Spain	Nov 13, 2025
+Event	When	Where	Deadline	
+IEEE-ICAICE 2025	2025 6th International Conference on Artificial Intelligence and Computer Engineering	
+Nov 7, 2025 - Nov 9, 2025	Chongqing, China	Nov 7, 2025
+EI/Scopus-DSInS 2025	2025 5th International Conference on Digital Society and Intelligent Systems-EI/Scopus	
+Nov 7, 2025 - Nov 9, 2025	Haikou,China	Nov 7, 2025
+EI/Scopus-ICDSIC 2025	2025 International Conference on Digital Society and Intelligent Computing-EI/Scopus	
+Nov 7, 2025 - Nov 9, 2025	Guangzhou, China	Nov 7, 2025
+SOEA 2026	10th International Conference on Software Engineering and Applications	
+Jan 24, 2026 - Jan 25, 2026	Copenhagen, Denmark	Nov 8, 2025
+MLTEC 2025	6th International Conference on Machine Learning Techniques	
+Nov 15, 2025 - Nov 16, 2025	Zurich, Switzerland	Nov 8, 2025
+IJDKP 2025	International Journal of Data Mining & Knowledge Management Process	
+N/A	N/A	Nov 8, 2025
+CONEDU 2026	6th International Conference of Education	
+Jan 17, 2026 - Jan 18, 2026	Zurich, Switzerland	Nov 8, 2025
+CSML 2026	4th International Conference on Computer Science and Machine Learning	
+Jan 24, 2026 - Jan 25, 2026	Copenhagen, Denmark	Nov 8, 2025
+SOFTPA 2026	5th International Conference on Emerging Practices in Software Process & Architecture	
+Jan 17, 2026 - Jan 18, 2026	Zurich, Switzerland	Nov 8, 2025
+ELELIJ 2025	Electrical and Electronics Engineering: An International Journal	
+N/A	N/A	Nov 8, 2025
+SPT 2025	2nd International Conference on Signal Processing Trends	
+Dec 18, 2025 - Dec 19, 2025	Virtual Conference	Nov 8, 2025
+MLIOB 2026	7th International Conference on Machine Learning, IOT and Blockchain	
+Jan 24, 2026 - Jan 25, 2026	Copenhagen, Denmark	Nov 8, 2025
+MEIJ 2025	Mechanical Engineering: An International Journal	
+N/A	N/A	Nov 8, 2025
+NLAI 2025	6th International Conference on NLP & Artificial Intelligence Techniques	
+Nov 22, 2025 - Nov 23, 2025	London, United Kingdom	Nov 8, 2025
+IBCOM 2025	6th International Conference on IoT, Blockchain & Cloud Computing	
+Nov 22, 2025 - Nov 23, 2025	London, United Kingdom	Nov 8, 2025
+VLSI 2025	16th International Conference on VLSI	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+IJSCAI 2025	International Journal on Soft Computing, Artificial Intelligence and Applications	
+N/A	N/A	Nov 8, 2025
+NLAICSE 2025	2nd International Conference on NLP, AI, Computer Science & Engineering	
+Dec 18, 2025 - Dec 19, 2025	Virtual Conference	Nov 8, 2025
+SIPO 2026	10th International Conference on Signal, Image Processing	
+Jan 24, 2026 - Jan 25, 2026	Copenhagen, Denmark	Nov 8, 2025
+MLDS 2025	6th International Conference on Machine Learning Techniques and Data Science	
+Nov 22, 2025 - Nov 23, 2025	London, United Kingdom	Nov 8, 2025
+Event	When	Where	Deadline	
+ANaNO 2025	2nd International Conference on Advanced Nanoscience and Technology	
+Nov 29, 2025 - Nov 30, 2025	Virtual Conference	Nov 8, 2025
+CHENG 2025	2nd International Conference on Advances in Chemistry & Chemical Engineering	
+Nov 29, 2025 - Nov 30, 2025	Virtual Conference	Nov 8, 2025
+ENERGY 2025	3rd International Conference on Energy	
+Dec 27, 2025 - Dec 28, 2025	Dubai, UAE	Nov 8, 2025
+ACINT 2025	3rd International Conference on Advanced Computational Intelligence	
+Dec 27, 2025 - Dec 28, 2025	Dubai, UAE	Nov 8, 2025
+NET 2026	10th International Conference on Networks and Communications	
+Jan 24, 2026 - Jan 25, 2026	Copenhagen, Denmark	Nov 8, 2025
+MLCL 2026	7th International Conference on Machine learning and Cloud Computing	
+Jan 17, 2026 - Jan 18, 2026	Zurich, Switzerland	Nov 8, 2025
+CAIJ 2025	Computer Applications: An International Journal	
+N/A	N/A	Nov 8, 2025
+IJNSA 2025	International Journal of Network Security & Its Applications - ERA Indexed, H Index - 51	
+N/A	N/A	Nov 8, 2025
+ARIN 2026	12th International Conference on Artificial Intelligence	
+Jan 17, 2026 - Jan 18, 2026	Zurich, Switzerland	Nov 8, 2025
+IOTSEC 2025	2nd International Conference on IoT & Information Security	
+Dec 18, 2025 - Dec 19, 2025	Virtual Conference	Nov 8, 2025
+DNLP 2026	7th International Conference on Data Mining and NLP	
+Jan 24, 2026 - Jan 25, 2026	Copenhagen, Denmark	Nov 8, 2025
+ITEORY 2025	3rd International Conference on Information Theory and Machine Learning	
+Dec 27, 2025 - Dec 28, 2025	Dubai, UAE	Nov 8, 2025
+AIAA 2025	15th International Conference on Artificial Intelligence, Soft Computing and Applications	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+ICCSEA 2025	15th International Conference on Computer Science, Engineering and Applications	
+Nov 22, 2025 - Nov 23, 2025	London, United Kingdom	Nov 8, 2025
+BIOE 2025	11th International Conference on Bioscience & Engineering	
+Dec 18, 2025 - Dec 19, 2025	Virtual Conference	Nov 8, 2025
+SCM 2025	8th International Conference on Soft Computing, Control and Mathematics	
+Dec 18, 2025 - Dec 19, 2025	Virtual Conference	Nov 8, 2025
+IJSC 2025	International Journal on Soft Computing	
+N/A	N/A	Nov 8, 2025
+HAS 2025	2nd International Conference on Humanities, Art and Social Studies	
+Nov 29, 2025 - Nov 30, 2025	Virtual Conference	Nov 8, 2025
+NLPTA 2025	6th International Conference on NLP Techniques and Applications	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+DPPR 2025	15th International Conference on Digital Image Processing and Pattern Recognition	
+Dec 20, 2025 - Dec 21, 2025	Sydney, Australia	Nov 8, 2025
+Event	When	Where	Deadline	
+CORAJ 2025	3rd International Conference on Operations Research and Applications	
+Dec 27, 2025 - Dec 28, 2025	Dubai, UAE	Nov 8, 2025
+CSITA 2026	12th International Conference on Computer Science, Information Technology and Applications	
+Jan 17, 2026 - Jan 18, 2026	Zurich, Switzerland	Nov 8, 2025
+IJCI 2025	International Journal on Cybernetics & Informatics	
+N/A	N/A	Nov 9, 2025
+IJCSIT 2025	International Journal of Computer Science and Information Technology - H-index 60	
+N/A	N/A	Nov 9, 2025
+IJCSA 2025	International Journal on Computational Science & Applications	
+N/A	N/A	Nov 9, 2025
+CSEIJ 2025	Call for Conference Proceedings - Computer Science & Engineering: An International Journal	
+N/A	N/A	Nov 9, 2025
+IJAIT 2025	International Journal of Advanced Information Technology	
+N/A	N/A	Nov 9, 2025
+Ei/Scopus-SGGEA 2025	2025 2nd Asia Conference on Smart Grid, Green Energy and Applications (SGGEA 2025)	
+Dec 12, 2025 - Dec 14, 2025	Shanghai, China	Nov 10, 2025
+NLPIR 2025	Springer--2025 9th International Conference on Natural Language Processing and Information Retrieval (NLPIR 2025)	
+Dec 12, 2025 - Dec 14, 2025	Fukuoka, Japan	Nov 10, 2025
+Singapore-CDICS 2025	2025 3rd International Conference on Data, Information and Computing Science (CDICS 2025)	
+Dec 5, 2025 - Dec 7, 2025	Singapore	Nov 10, 2025
+ICRMV 2026	2026 10th International Conference on Robotics and Machine Vision (ICRMV 2026)	
+Mar 26, 2026 - Mar 28, 2026	Osaka, Japan	Nov 10, 2025
+IJPLA 2025	International Journal of Programming Languages and Applications	
+N/A	N/A	Nov 10, 2025
+ACPR 2025	The 8th Asian Conference on Pattern Recognition	
+Nov 10, 2025 - Nov 13, 2025	Gold Coast, Australia	Nov 10, 2025 (Nov 3, 2025)
+Springer ICMLC 2026	Springer--2026 18th International Conference on Machine Learning and Computing (ICMLC 2026)	
+Feb 6, 2026 - Feb 9, 2026	Nanjing, China	Nov 10, 2025
+AEIJ 2025	Advanced Energy: An International Journal	
+N/A	N/A	Nov 10, 2025
+ACDSA 2026(new)	3rd International Conference on Artificial Intelligence, Computer, Data Sciences and Applications	
+Feb 5, 2026 - Feb 7, 2026	Boracay Island, Philippines	Nov 10, 2025
+IJWesT 2025	International Journal of Web & Semantic Technology	
+N/A	N/A	Nov 10, 2025
+AAIML 2026	IEEE--2026 International Conference on Advances in Artificial Intelligence and Machine Learning	
+Mar 20, 2026 - Mar 22, 2026	Tokyo, Japan	Nov 10, 2025
+MLCI 2026	2026 International Conference on Machine Learning and Computational Intelligence (MLCI 2026)	
+Apr 18, 2026 - Apr 20, 2026	Ho Chi Minh City, Vietnam	Nov 10, 2025
+IEEE-ICSE 2025	IEEE 2025 2nd International Conference on Intelligent Communication, Sensing and Electromagnetics-IEEE Xplore/EI/Scopus	
+Dec 12, 2025 - Dec 14, 2025	Shenzhen, China	Nov 10, 2025
